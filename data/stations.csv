@@ -1,0 +1,151 @@
+"station_id","station_name","city","state","latitude","longitude","capacity","opening_date","status"
+1,Koramangala Hub,Bengaluru,Karnataka,12.927923,77.627108,3,"2021-05-12",Active
+2,Indiranagar Swap,Bengaluru,Karnataka,12.978400,77.640800,3,"2020-08-22",Active
+3,Whitefield Charge,Bengaluru,Karnataka,12.969800,77.749900,5,"2021-01-10",Active
+4,HSR Layout Point,Bengaluru,Karnataka,12.912100,77.644600,3,"2021-03-05",Active
+5,Jayanagar Station,Bengaluru,Karnataka,12.929900,77.582600,2,"2021-06-18",Active
+6,Malleswaram Hub,Bengaluru,Karnataka,13.003100,77.564300,4,"2021-09-02",Maintenance
+7,City Center Swap,Bengaluru,Karnataka,12.971600,77.594600,4,"2022-01-15",Active
+8,Marathahalli Fast,Bengaluru,Karnataka,12.956900,77.701100,3,"2022-04-10",Active
+9,Electronic City Hub,Bengaluru,Karnataka,12.839900,77.677000,5,"2022-07-22",Active
+10,Bellandur Point,Bengaluru,Karnataka,12.927400,77.675000,2,"2022-11-05",Active
+11,BTM Layout Swap,Bengaluru,Karnataka,12.916600,77.610100,3,"2023-02-14",Active
+12,mG rOaD cEnTeR,Bengaluru,Karnataka,12.973800,77.611900,3,"2023-05-30",Active
+13,Yelahanka Volt,Bengaluru,Karnataka,13.100700,77.596300,4,"2023-08-12",Active
+14,Banashankari Station,Bengaluru,Karnataka,,,2,"2023-11-20",Maintenance
+15,Hebbal Charge,Bengaluru,Karnataka,13.035400,77.598800,4,"2024-02-08",Active
+16,Andheri East Hub,Mumbai,Maharashtra,19.113600,72.869700,4,"2020-03-10",Active
+17,Bandra West Swap,Mumbai,Maharashtra,19.059600,72.829500,3,"2020-09-15",Active
+18,Powai Point,Mumbai,Maharashtra,19.117600,72.906000,5,"2021-02-28",Active
+19,Goregaon Charge,Mumbai,Maharashtra,19.166300,72.852600,3,"2021-05-14",Active
+20,Dadar Central,Mumbai,Maharashtra,19.017800,72.847800,4,"2021-08-05",Active
+21,City Center Swap,Mumbai,Maharashtra,18.932200,72.826400,4,"2021-11-20",Active
+22,Borivali Fast,Mumbai,maharashtra,19.230700,72.856700,3,"2022-03-10",Active
+23,Vikhroli Station,Mumbai,Maharashtra,19.111100,72.927800,2,"2022-06-18",Inactive
+24,Kurla Hub,Mumbai,Maharashtra,19.072800,72.879700,3,"2022-09-02",Active
+25,Malad West Point,Mumbai,Maharashtra,19.187400,72.835300,4,"2022-12-15",Active
+26,cHuRcHGaTe vOlT,Mumbai,Maharashtra,18.932000,72.827700,2,"2023-04-10",Active
+27,Navi Mumbai Swap,Mumbai,Maharashtra,,,4,"2023-07-25",Active
+28,Colaba Center,Mumbai,Maharashtra,18.906700,72.814700,3,"2023-10-08",Maintenance
+29,Thane Hub,Mumbai,Maharashtra,19.218300,72.978100,4,"2024-01-14",Active
+30,Worli Station,Mumbai,Maharashtra,19.016600,72.816600,3,"2024-04-30",Active
+31,Connaught Place Hub,Delhi,Delhi,28.631500,77.216700,4,"2020-04-12",Active
+32,South Ex Swap,Delhi,Delhi,28.568400,77.220100,3,"2020-10-20",Active
+33,Dwarka Sector 10,Delhi,Delhi,28.582300,77.050000,5,"2021-03-15",Active
+34,Rohini Point,Delhi,Delhi,28.704100,77.102500,3,"2021-06-25",Active
+35,Vasant Kunj Charge,Delhi,Delhi,28.529300,77.154100,4,"2021-09-18",Active
+36,City Center Swap,Delhi,Delhi,28.613900,77.209000,4,"2021-12-05",Active
+37,Karol Bagh Station,Delhi,Delhi,28.653800,77.188800,3,"2022-02-14",Maintenance
+38,Lajpat Nagar Hub,Delhi,Delhi,28.567700,77.243300,2,"2022-05-30",Active
+39,Mayur Vihar Fast,Delhi,Delhi,28.605200,77.296500,3,"2022-08-12",Active
+40,Pitampura Volt,Delhi,Delhi,28.698100,77.138800,4,"2022-11-20",Active
+41,Janakpuri Center,Delhi,Delhi,,,2,"2023-03-05",Active
+42,Saket Point,Delhi,DELHI,28.524600,77.206600,4,"2023-06-18",Active
+43,cHaNdNi cHoWk sWaP,Delhi,Delhi,28.650500,77.230300,3,"2023-09-10",Active
+44,Nehru Place Hub,Delhi,Delhi,28.550300,77.250200,4,"2023-12-22",Active
+45,Airport Station,Delhi,Delhi,28.556200,77.100000,5,"2024-04-05",Active
+46,Hi-Tech City Hub,Hyderabad,Telangana,17.443500,78.377200,4,"2020-05-18",Active
+47,Gachibowli Swap,Hyderabad,Telangana,17.440100,78.348900,4,"2020-11-25",Active
+48,Jubilee Hills Point,Hyderabad,Telangana,17.432600,78.407100,3,"2021-04-10",Active
+49,Banjara Hills Charge,Hyderabad,Telangana,17.415600,78.441900,3,"2021-07-22",Active
+50,Secunderabad Center,Hyderabad,Telangana,17.439900,78.498300,4,"2021-10-15",Active
+51,City Center Swap,Hyderabad,Telangana,17.385000,78.486700,4,"2022-01-08",Maintenance
+52,Madhapur Fast,Hyderabad,Telangana,17.448300,78.391500,3,"2022-04-20",Active
+53,Kondapur Station,Hyderabad,Telangana,17.462200,78.358700,3,"2022-07-12",Active
+54,Kukatpally Hub,Hyderabad,Telangana,17.484900,78.399500,4,"2022-10-05",Inactive
+55,Begumpet Volt,Hyderabad,Telangana,17.444800,78.465500,2,"2023-01-18",Active
+56,Airport Station,Hyderabad,Telangana,17.240300,78.429400,5,"2023-05-02",Active
+57,aMeErPeT pOiNt,Hyderabad,Telangana,17.435700,78.444500,3,"2023-08-15",Active
+58,Dilsukhnagar Swap,Hyderabad,Telangana,17.368800,78.524700,3,"2023-11-28",Active
+59,Miyapur Center,Hyderabad,Telangana,17.496800,78.339200,4,"2024-03-10",Active
+60,Tolichowki Hub,Hyderabad,Telangana,17.399000,78.413600,2,"2024-06-25",Active
+61,T Nagar Hub,Chennai,Tamil Nadu,13.041800,80.234100,4,"2020-06-22",Active
+62,Adyar Swap,Chennai,Tamil Nadu,13.001200,80.256500,3,"2020-12-10",Active
+63,Velachery Point,Chennai,Tamil Nadu,12.981500,80.218000,5,"2021-05-05",Active
+64,Anna Nagar Charge,Chennai,Tamil Nadu,13.085000,80.210100,3,"2021-08-15",Active
+65,OMR Fast,Chennai,Tamil Nadu,12.872700,80.222300,4,"2021-11-02",Active
+66,City Center Swap,Chennai,Tamil Nadu,13.082700,80.270700,4,"2022-02-20",Maintenance
+67,Tambaram Station,Chennai,Tamil Nadu,12.922900,80.127500,3,"2022-05-14",Active
+68,Guindy Hub,Chennai,Tamil Nadu,13.010200,80.215500,3,"2022-08-25",Active
+69,Besant Nagar Volt,Chennai,Tamil Nadu,12.998400,80.272400,2,"2022-12-10",Active
+70,Porur Center,Chennai,Tamil Nadu,13.038200,80.156500,4,"2023-03-22",Active
+71,mYlApOrE pOiNt,Chennai,Tamil Nadu,13.036800,80.267600,3,"2023-06-08",Active
+72,Airport Station,Chennai,Tamil Nadu,,,4,"2023-09-15",Active
+73,Nungambakkam Swap,Chennai,Tamil Nadu,13.060400,80.241500,3,"2023-12-05",Active
+74,Alwarpet Charge,Chennai,Tamil Nadu,13.033500,80.252400,4,"2024-03-20",Active
+75,Thiruvanmiyur Hub,Chennai,Tamil Nadu,12.983000,80.259400,2,"2024-07-02",Active
+76,Koregaon Park Hub,Pune,Maharashtra,18.536200,73.894000,4,"2020-07-15",Active
+77,Viman Nagar Swap,Pune,Maharashtra,18.567900,73.914300,3,"2021-01-05",Active
+78,Hinjewadi Point,Pune,Maharashtra,18.591300,73.738900,5,"2021-06-12",Active
+79,Shivaji Nagar Charge,Pune,Maharashtra,18.530800,73.847500,3,"2021-09-25",Active
+80,Kothrud Fast,Pune,Maharashtra,18.507400,73.807700,4,"2021-12-18",Maintenance
+81,City Center Swap,Pune,Maharashtra,18.520400,73.856700,4,"2022-03-30",Active
+82,Baner Station,Pune,Maharashtra,18.559000,73.786800,3,"2022-06-22",Active
+83,Wakad Hub,Pune,Maharashtra,18.598700,73.768800,3,"2022-09-14",Active
+84,Magarpatta Volt,Pune,Maharashtra,18.515700,73.927200,4,"2022-12-05",Active
+85,Hadapsar Center,Pune,Maharashtra,18.496700,73.941700,4,"2023-03-18",Active
+86,Kalyani Nagar Point,Pune,Maharashtra,18.547100,73.902600,2,"2023-07-10",Active
+87,Airport Station,Pune,Maharashtra,18.579300,73.908900,4,"2023-10-22",Active
+88,Aundh Swap,Pune,Maharashtra,18.560600,73.807500,3,"2024-01-15",Active
+89,Kharadi Charge,Pune,Maharashtra,18.551500,73.934800,4,"2024-04-28",Active
+90,Pimpri Hub,Pune,Maharashtra,18.627900,73.803800,2,"2024-08-12",Active
+91,Salt Lake Hub,Kolkata,West Bengal,22.586600,88.411600,4,"2020-08-10",Active
+92,Park Street Swap,Kolkata,West Bengal,22.551500,88.351200,3,"2021-02-22",Active
+93,New Town Point,Kolkata,West Bengal,22.578600,88.468200,5,"2021-07-18",Active
+94,Ballygunge Charge,Kolkata,West Bengal,22.528000,88.365900,3,"2021-10-30",Maintenance
+95,Howrah Fast,Kolkata,West Bengal,22.595800,88.323600,4,"2022-01-25",Active
+96,City Center Swap,Kolkata,West Bengal,22.572600,88.363900,4,"2022-04-18",Active
+97,Jadavpur Station,Kolkata,West Bengal,22.495500,88.364300,3,"2022-07-12",Active
+98,Gariahat Hub,Kolkata,West Bengal,22.517000,88.368600,3,"2022-10-28",Active
+99,Rajarhat Volt,Kolkata,West Bengal,22.614600,88.441800,4,"2023-02-10",Active
+100,Esplanade Center,Kolkata,West Bengal,22.564500,88.343300,4,"2023-05-25",Inactive
+101,Dharmatala Point,Kolkata,West Bengal,22.564200,88.349900,2,"2023-08-14",Active
+102,Airport Station,Kolkata,West Bengal,,,4,"2023-11-30",Active
+103,Bidhannagar Swap,Kolkata,West Bengal,22.586400,88.414000,3,"2024-03-05",Active
+104,Dum Dum Charge,Kolkata,West Bengal,22.623100,88.428700,4,"2024-06-18",Active
+105,Tollygunge Hub,Kolkata,West Bengal,22.487600,88.344400,2,"2024-09-22",Active
+106,SG Highway Hub,Ahmedabad,Gujarat,23.033800,72.505400,4,"2020-09-05",Active
+107,Satellite Swap,Ahmedabad,Gujarat,23.028900,72.523000,3,"2021-03-14",Active
+108,Vastrapur Point,Ahmedabad,Gujarat,23.035300,72.528800,4,"2021-08-20",Active
+109,Navrangpura Charge,Ahmedabad,Gujarat,23.036600,72.561100,3,"2021-11-12",Active
+110,Maninagar Fast,Ahmedabad,Gujarat,22.993400,72.602200,4,"2022-02-28",Maintenance
+111,City Center Swap,Ahmedabad,Gujarat,23.022500,72.571400,4,"2022-05-15",Active
+112,Prahlad Nagar Station,Ahmedabad,Gujarat,23.012000,72.501500,3,"2022-08-24",Active
+113,Bopal Hub,Ahmedabad,Gujarat,23.031500,72.457300,3,"2022-11-08",Active
+114,Gota Volt,Ahmedabad,Gujarat,23.094500,72.540100,4,"2023-03-12",Active
+115,Ashram Road Center,Ahmedabad,Gujarat,23.032100,72.569400,4,"2023-06-30",Active
+116,Thaltej Point,Ahmedabad,Gujarat,23.048700,72.511300,2,"2023-09-18",Active
+117,Airport Station,Ahmedabad,Gujarat,23.077200,72.634600,4,"2023-12-10",Active
+118,Paldi Swap,Ahmedabad,Gujarat,23.011800,72.566300,3,"2024-04-05",Active
+119,Chandkheda Charge,Ahmedabad,Gujarat,23.109700,72.584300,4,"2024-07-14",Active
+120,Naroda Hub,Ahmedabad,Gujarat,23.067300,72.656500,2,"2024-10-25",Active
+121,Malviya Nagar Hub,Jaipur,Rajasthan,26.853000,75.804700,4,"2020-10-12",Active
+122,Vaishali Nagar Swap,Jaipur,Rajasthan,26.903800,75.741000,3,"2021-04-25",Active
+123,Mansarovar Point,Jaipur,Rajasthan,26.862500,75.760600,4,"2021-09-08",Active
+124,C-Scheme Charge,Jaipur,Rajasthan,26.908000,75.798100,3,"2021-12-15",Active
+125,Bani Park Fast,Jaipur,Rajasthan,26.928700,75.790300,4,"2022-03-22",Active
+126,City Center Swap,Jaipur,Rajasthan,26.912400,75.787300,4,"2022-06-10",Maintenance
+127,Tonk Road Station,Jaipur,Rajasthan,26.837500,75.803400,3,"2022-09-28",Active
+128,Raja Park Hub,Jaipur,Rajasthan,26.892000,75.829000,3,"2023-01-14",Active
+129,Jagatpura Volt,Jaipur,Rajasthan,26.822800,75.856900,4,"2023-04-30",Active
+130,Civil Lines Center,Jaipur,Rajasthan,26.906900,75.779700,3,"2023-07-15",Active
+131,Johari Bazar Point,Jaipur,Rajasthan,26.920200,75.826000,2,"2023-10-05",Active
+132,Airport Station,Jaipur,Rajasthan,26.828900,75.805600,4,"2024-01-20",Active
+133,Sanganer Swap,Jaipur,Rajasthan,26.821900,75.793800,3,"2024-05-12",Active
+134,Jhotwara Charge,Jaipur,Rajasthan,26.944200,75.753300,4,"2024-08-28",Active
+135,Sitapura Hub,Jaipur,Rajasthan,26.772000,75.834000,2,"2024-11-15",Active
+136,Gomti Nagar Hub,Lucknow,Uttar Pradesh,26.852900,80.999600,4,"2020-11-20",Active
+137,Alambagh Swap,Lucknow,Uttar Pradesh,26.804300,80.902200,3,"2021-05-18",Active
+138,Indira Nagar Point,Lucknow,Uttar Pradesh,26.884500,80.985900,4,"2021-10-05",Active
+139,Hazratganj Charge,Lucknow,Uttar Pradesh,26.848800,80.941200,3,"2022-01-22",Active
+140,Chowk Fast,Lucknow,Uttar Pradesh,26.870300,80.903800,4,"2022-04-10",Maintenance
+141,City Center Swap,Lucknow,Uttar Pradesh,26.846700,80.946200,4,"2022-07-25",Active
+142,Mahanagar Station,Lucknow,Uttar Pradesh,26.877800,80.950700,3,"2022-10-18",Active
+143,Vikas Nagar Hub,Lucknow,Uttar Pradesh,26.896300,80.963400,3,"2023-02-05",Active
+144,Aashiana Volt,Lucknow,Uttar Pradesh,26.786500,80.916300,4,"2023-05-14",Active
+145,Kapoorthala Center,Lucknow,Uttar Pradesh,26.883900,80.943000,3,"2023-08-28",Active
+146,Aminabad Point,Lucknow,Uttar Pradesh,26.844300,80.923400,2,"2023-11-15",Active
+147,Airport Station,Lucknow,Uttar Pradesh,26.760600,80.885600,4,"2024-02-10",Active
+148,Rajajipuram Swap,Lucknow,Uttar Pradesh,26.837800,80.887200,3,"2024-06-02",Active
+149,Nirala Nagar Charge,Lucknow,Uttar Pradesh,26.880800,80.938800,3,"2024-09-18",Active
+150,Aliganj Hub,Lucknow,Uttar Pradesh,26.890600,80.944200,2,"2024-12-05",Maintenance
